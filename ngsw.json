@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1797523630357,
+  "timestamp": 1797524251681,
   "index": "/EndoDays/index.html",
   "assetGroups": [
     {
@@ -18,7 +18,7 @@
         "/EndoDays/icon-512.png",
         "/EndoDays/icon.svg",
         "/EndoDays/index.html",
-        "/EndoDays/main-5SIE6NCB.js",
+        "/EndoDays/main-KC45N3RG.js",
         "/EndoDays/manifest.webmanifest",
         "/EndoDays/mark.svg",
         "/EndoDays/media/dm-sans-latin-ext-wght-normal-7P2MDJRX.woff2",
@@ -40,8 +40,8 @@
     "/EndoDays/icon-192.png": "10006438b23eda7ea698a3688db0ae28d160dfc4",
     "/EndoDays/icon-512.png": "7521d0d06d5848da8e1ed5a5e2e28a23dbb14d6a",
     "/EndoDays/icon.svg": "86e10d4b4009e33a8beb8a6e89c1388cac07520a",
-    "/EndoDays/index.html": "6db3c8263e5e50b61c9eb77ffa5b840f13fadf87",
-    "/EndoDays/main-5SIE6NCB.js": "c9f1161f3b59cb1390716655ce714d96f278a6b3",
+    "/EndoDays/index.html": "720b4dfc027c0ff0cece8c1eb781f91d2544b29c",
+    "/EndoDays/main-KC45N3RG.js": "26d22f2f1af50c0abd4ed3b8b0a0f4be2ae75780",
     "/EndoDays/manifest.webmanifest": "c8d884b84597ec91397359950de3348b8e8a9f0e",
     "/EndoDays/mark.svg": "78e5d2da6bb40d00d0fca2ca03eee36777470feb",
     "/EndoDays/media/dm-sans-latin-ext-wght-normal-7P2MDJRX.woff2": "f78180b12b6a10916c19c50b9f8e7736d63bed4a",
