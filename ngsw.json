@@ -1,0 +1,74 @@
+{
+  "configVersion": 1,
+  "timestamp": 1797523630357,
+  "index": "/EndoDays/index.html",
+  "assetGroups": [
+    {
+      "name": "app",
+      "installMode": "prefetch",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/EndoDays/DM-Sans-LICENSE.txt",
+        "/EndoDays/Fraunces-LICENSE.txt",
+        "/EndoDays/icon-180.png",
+        "/EndoDays/icon-192.png",
+        "/EndoDays/icon-512.png",
+        "/EndoDays/icon.svg",
+        "/EndoDays/index.html",
+        "/EndoDays/main-5SIE6NCB.js",
+        "/EndoDays/manifest.webmanifest",
+        "/EndoDays/mark.svg",
+        "/EndoDays/media/dm-sans-latin-ext-wght-normal-7P2MDJRX.woff2",
+        "/EndoDays/media/dm-sans-latin-wght-normal-X7UMQEPN.woff2",
+        "/EndoDays/media/fraunces-latin-ext-wght-normal-TSHRDW4E.woff2",
+        "/EndoDays/media/fraunces-latin-wght-normal-JFHRBIO6.woff2",
+        "/EndoDays/media/fraunces-vietnamese-wght-normal-FTDTVAOF.woff2",
+        "/EndoDays/media/meadow-KCFLC5VS.svg",
+        "/EndoDays/styles-I2XO7PNS.css"
+      ],
+      "patterns": []
+    }
+  ],
+  "dataGroups": [],
+  "hashTable": {
+    "/EndoDays/DM-Sans-LICENSE.txt": "74a6033fd182ed48ea6214d198d78a1031ef7166",
+    "/EndoDays/Fraunces-LICENSE.txt": "7f46386090ba880dc72b94eac95ccf2152de1460",
+    "/EndoDays/icon-180.png": "2def5d7aee6ad88a20f5f14007f6413814fd80d3",
+    "/EndoDays/icon-192.png": "10006438b23eda7ea698a3688db0ae28d160dfc4",
+    "/EndoDays/icon-512.png": "7521d0d06d5848da8e1ed5a5e2e28a23dbb14d6a",
+    "/EndoDays/icon.svg": "86e10d4b4009e33a8beb8a6e89c1388cac07520a",
+    "/EndoDays/index.html": "6db3c8263e5e50b61c9eb77ffa5b840f13fadf87",
+    "/EndoDays/main-5SIE6NCB.js": "c9f1161f3b59cb1390716655ce714d96f278a6b3",
+    "/EndoDays/manifest.webmanifest": "c8d884b84597ec91397359950de3348b8e8a9f0e",
+    "/EndoDays/mark.svg": "78e5d2da6bb40d00d0fca2ca03eee36777470feb",
+    "/EndoDays/media/dm-sans-latin-ext-wght-normal-7P2MDJRX.woff2": "f78180b12b6a10916c19c50b9f8e7736d63bed4a",
+    "/EndoDays/media/dm-sans-latin-wght-normal-X7UMQEPN.woff2": "c57593e0adc4cf99dd9e67cb782242220a061a9d",
+    "/EndoDays/media/fraunces-latin-ext-wght-normal-TSHRDW4E.woff2": "b2b9bcf887859c66450d98b2ab513aefa4b5fe5a",
+    "/EndoDays/media/fraunces-latin-wght-normal-JFHRBIO6.woff2": "eb27eca6fe5ab4586e8e9e4246000bac643e8e21",
+    "/EndoDays/media/fraunces-vietnamese-wght-normal-FTDTVAOF.woff2": "f24b2300edd57d909dcb02f0b97e2baebaf6f008",
+    "/EndoDays/media/meadow-KCFLC5VS.svg": "7fb771573c90a53307ff93922b4e989618f052fc",
+    "/EndoDays/styles-I2XO7PNS.css": "b5faa6c3374473cd8d5cac7a1f1b783d6924d576"
+  },
+  "navigationUrls": [
+    {
+      "positive": true,
+      "regex": "^\\/.*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*\\.[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*\\/.*$"
+    }
+  ],
+  "navigationRequestStrategy": "performance"
+}
